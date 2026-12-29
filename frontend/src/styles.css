@@ -1,0 +1,32 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, Arial, sans-serif; background: #f3f6f4; color: #1f2937; }
+.container { max-width: 1000px; margin: 0 auto; padding: 16px; }
+.navbar { display: flex; justify-content: space-between; align-items: center; background: #14532d; padding: 12px 20px; flex-wrap: wrap; gap: 8px; }
+.navbar a { color: #fff; text-decoration: none; margin-right: 14px; }
+.brand { font-weight: 700; font-size: 1.3rem; }
+.nav-links { display: flex; align-items: center; flex-wrap: wrap; }
+.nav-links .muted { color: #bbf7d0; margin-right: 10px; }
+.card { background: #fff; border-radius: 10px; padding: 14px; margin: 12px 0; box-shadow: 0 1px 4px rgba(0,0,0,.1); }
+.form { display: flex; flex-direction: column; gap: 10px; }
+.form.card { max-width: 560px; margin: 20px auto; }
+input, select, textarea { padding: 9px; border: 1px solid #cbd5e1; border-radius: 6px; font: inherit; }
+textarea { min-height: 70px; }
+.btn { background: #15803d; color: #fff; border: 2px solid #15803d; padding: 9px 16px; border-radius: 6px; cursor: pointer; text-decoration: none; font: inherit; }
+.btn.small { padding: 5px 12px; font-size: .9rem; }
+.btn.outline { background: #fff; color: #15803d; }
+.btn:disabled { opacity: .6; }
+.row { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; margin: 8px 0; }
+.muted { color: #64748b; font-size: .9rem; }
+.error { color: #b91c1c; }
+.badge { color: #fff; padding: 2px 8px; border-radius: 12px; font-size: .75rem; }
+.status { margin-left: auto; text-transform: capitalize; color: #475569; }
+.complaint { display: flex; gap: 14px; }
+.complaint-body { flex: 1; display: flex; flex-direction: column; gap: 5px; }
+.thumb { width: 150px; max-height: 120px; object-fit: cover; border-radius: 6px; }
+.stats { display: flex; gap: 12px; flex-wrap: wrap; }
+.stat { flex: 1; min-width: 130px; text-align: center; }
+.stat b { display: block; font-size: 1.6rem; color: #14532d; }
+.table { width: 100%; border-collapse: collapse; background: #fff; }
+.table th, .table td { padding: 8px; border-bottom: 1px solid #e2e8f0; text-align: left; }
+.grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+@media (max-width: 650px) { .complaint { flex-direction: column; } .grid2 { grid-template-columns: 1fr; } }
