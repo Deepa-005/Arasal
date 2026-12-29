@@ -147,4 +147,4 @@ St. Joseph's College of Engineering, Chennai
 
 ## 🔗 GitHub Repository
 
-[https://github.com/Deepa-005/Arasal](https://github.com/Deepa-005/Arasal)=
+[https://github.com/Deepa-005/Arasal](https://github.com/Deepa-005/Arasal)
